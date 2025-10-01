@@ -3,6 +3,15 @@ uv sync
 . .venv/bin/activate
 
 quarto render reprex.qmd
+quarto preview reprex.qmd
+```
+
+In the preview, the text "This is some super special text!" should appear in red.
+
+You can see this in action with Shiny, where the text is indeed red:
+
+```bash
+uv run shiny run app.py
 ```
 
 <details><summary>quarto check</summary>
